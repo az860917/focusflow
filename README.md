@@ -9,8 +9,6 @@
 
 ## 📸 Demo
 
-🔗 **[Live Demo](https://your-demo-url.vercel.app)**
-
 ![FocusFlow Screenshot](./screenshot.png)
 
 ---
