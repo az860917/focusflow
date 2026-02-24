@@ -162,7 +162,7 @@ useEffect(() => {
 ## 🚀 本地啟動
 
 ```bash
-git clone https://github.com/your-username/focusflow.git
+git clone https://github.com/az860917/focusflow.git
 cd focusflow
 npm install
 npm run dev
@@ -205,4 +205,4 @@ npm install vite-plugin-pwa -D
 
 ## 📄 License
 
-MIT © 2025 [](https://github.com/your-username)
+MIT © 2025 [林冠宇](https://github.com/az860917)
